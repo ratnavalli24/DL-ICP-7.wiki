@@ -6,15 +6,16 @@ TASK :
 1. Program a new simple version game for CartPole without considering DQN
 
 CODE SCREENSHOTS :
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.1.PNG
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.2.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.1.PNG)
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.3.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.2.PNG)
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.1%20OUTPUT.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.3.PNG)
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.2%20OUTPUT.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.1%20OUTPUT.PNG)
+
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/1.2%20OUTPUT.PNG)
 
 Here few changes are made in the source code through which the above output can be obtained.
 
@@ -26,17 +27,17 @@ next_state, reward, done, _ = env.step(env.action_space.sample())
 
 CODE SCREENSHOTS :
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.1.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.1.PNG)
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.2.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.2.PNG)
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.3.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.3.PNG)
 
 OUTPUT SCREENSHOTS:
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.1%20OUTPUT.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.1%20OUTPUT.PNG)
 
-https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.2%20OUTPUT.PNG
+![](https://github.com/ratnavalli24/DL-ICP-7/blob/master/Documentation/2.2%20OUTPUT.PNG)
 
 Here few changes are made in the source code through which the above output can be obtained.
 
